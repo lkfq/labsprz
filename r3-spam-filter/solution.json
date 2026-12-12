@@ -1,0 +1,6 @@
+{
+  "author": "Никитин Никита",
+  "language": "Go",
+  "build": "go build -o solution.exe .",
+  "run": "solution.exe"
+}
